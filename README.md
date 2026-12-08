@@ -2,6 +2,8 @@
 
 An accessible platform for Indian higher-education institutions to record accommodation plans, track support delivered, monitor statutory compliance, manage approvals and handle grievances for specially abled students. Built to WCAG 2.1 Level AA.
 
+> **Open-source college project.** Samavesh was built as a college project and is released under the [MIT License](LICENSE). It is not a hosted service; run it yourself with the setup below.
+
 ## Setup
 
 Requirements: Python 3.12, [uv](https://docs.astral.sh/uv/), Node 22+, pnpm 11+.
@@ -81,3 +83,7 @@ frontend/  Next.js 16 (App Router), TypeScript, Tailwind 4
 - The compliance checklist is seeded with illustrative RPwD Act 2016 and UGC references. Each is marked "verify against official text". This is not legal advice.
 - Alembic migration files are not generated yet; development uses `create_all` through the seed script.
 - Out of scope: medical assessment, legal advice, payments, machine learning.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

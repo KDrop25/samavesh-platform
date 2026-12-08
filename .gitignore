@@ -12,3 +12,5 @@ playwright-report/
 
 # graft's local graph cache — regenerable, not committed (run `graft build`).
 /graft/
+.serena/
+.token-savior-cache.json
